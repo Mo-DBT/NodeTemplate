@@ -45,7 +45,7 @@
     "cors": "^2.8.5",
     "crypto": "^1.0.1",
     "express": "^4.18.2",
-    "govuk-frontend": "^4.7.0",
+    "govuk-frontend": "^6.1.0",
     "helmet": "^7.0.0",
     "logging": "github:Mouhajer-CO/LoggingTemplate#test",
     "nunjucks": "^3.2.4"
